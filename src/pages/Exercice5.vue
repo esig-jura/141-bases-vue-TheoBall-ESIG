@@ -10,7 +10,7 @@
 
         <v-card-text>
           <v-alert type="success" class="mb-2">
-            Vous avez mentionné "Pokémon" !
+            Vous avez mentionné "Pokémooon" !
           </v-alert>
 
           <v-text-field
